@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary brand -->
+    <color name="ecostay_primary">#1B5E20</color>
+    <color name="ecostay_primary_dark">#0D3D10</color>
+    <color name="ecostay_primary_light">#2E7D32</color>
+    <color name="ecostay_accent">#66BB6A</color>
+    <color name="ecostay_on_primary">#FFFFFF</color>
+
+    <!-- Surfaces -->
+    <color name="ecostay_background">#F5F7F5</color>
+    <color name="ecostay_surface">#FFFFFF</color>
+    <color name="ecostay_card_surface">#FFFFFF</color>
+
+    <!-- Text -->
+    <color name="ecostay_text_primary">#1A1A1A</color>
+    <color name="ecostay_text_secondary">#5C6B5C</color>
+    <color name="ecostay_text_hint">#8A9A8A</color>
+
+    <!-- UI -->
+    <color name="ecostay_divider">#E0E6E0</color>
+    <color name="ecostay_chip_bg">#E8F5E9</color>
+    <color name="ecostay_price_highlight">#1B5E20</color>
+
+    <!-- Feature cards on guest dashboard -->
+    <color name="ecostay_feature_rooms">#E3F2FD</color>        <!-- light blue -->
+    <color name="ecostay_feature_activities">#E0F7FA</color>  <!-- light teal -->
+    <color name="ecostay_feature_restaurants">#FFF3E0</color><!-- light orange -->
+    <color name="ecostay_feature_community">#F3E5F5</color>   <!-- light purple -->
+
+    <!-- Guest activity list: available vs fully reserved -->
+    <color name="ecostay_card_available">#E8F5E9</color>      <!-- light green -->
+    <color name="ecostay_card_full">#FFEBEE</color>           <!-- light red -->
+
+    <!-- Cancelled booking: red highlight, inactive -->
+    <color name="ecostay_booking_cancelled_bg">#FFEBEE</color> <!-- light red -->
+    <color name="ecostay_booking_cancelled_status">#C62828</color> <!-- dark red -->
+    <color name="ecostay_booking_cancelled_text">#8A9A8A</color>  <!-- muted for inactive -->
+</resources>

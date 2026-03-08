@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.EcoStay" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/ecostay_primary</item>
+        <item name="colorPrimaryVariant">@color/ecostay_primary_dark</item>
+        <item name="colorOnPrimary">@color/ecostay_on_primary</item>
+        <item name="colorSecondary">@color/ecostay_accent</item>
+        <item name="colorSurface">@color/ecostay_surface</item>
+        <item name="android:windowBackground">@color/ecostay_background</item>
+        <item name="android:statusBarColor">@color/ecostay_primary_dark</item>
+        <item name="android:navigationBarColor">@color/ecostay_surface</item>
+        <item name="materialButtonStyle">@style/Widget.EcoStay.Button.Primary</item>
+    </style>
+
+</resources>

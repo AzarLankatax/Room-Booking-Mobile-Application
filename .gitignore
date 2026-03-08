@@ -1,0 +1,51 @@
+# ========== Android (AndroidApp/) ==========
+# Build outputs
+AndroidApp/build/
+AndroidApp/app/build/
+AndroidApp/.gradle/
+AndroidApp/captures/
+AndroidApp/.externalNativeBuild/
+AndroidApp/.cxx/
+
+# Local configuration
+AndroidApp/local.properties
+
+# Android Studio / IntelliJ
+AndroidApp/.idea/
+AndroidApp/*.iml
+AndroidApp/app/*.iml
+*.iws
+*.ipr
+
+# Gradle (wrapper files are usually committed so others can build)
+# AndroidApp/gradle/wrapper/gradle-wrapper.jar
+
+# Signing (do not commit keystores)
+*.jks
+*.keystore
+
+# ========== PHP / Backend ==========
+# Optional: uncomment if you use Composer
+# backend/vendor/
+
+# Local env overrides (if you add a private .env later)
+# backend/.env.local.php
+
+# PHP logs
+*.log
+
+# ========== General / OS ==========
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Debug / IDE
+debug-*.log
+.cursor/
+
+# ========== Optional: keep gradle wrapper ==========
+# gradle-wrapper.jar is binary; often committed for reproducible builds.
+# If your repo is private and you want to ignore it, uncomment:
+# AndroidApp/gradle/wrapper/gradle-wrapper.jar
